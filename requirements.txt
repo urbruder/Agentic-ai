@@ -1,5 +1,5 @@
 langchain
-langchain_community
+langchain-community
 langchain-openai
 langchain-groq
 python-dotenv
@@ -11,3 +11,4 @@ pypdf
 bs4
 langchain-text-splitters
 chromadb
+langchain-ollama
